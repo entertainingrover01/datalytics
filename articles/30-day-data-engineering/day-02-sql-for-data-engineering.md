@@ -1,3 +1,4 @@
+---
 title: SQL for Data Engineering: Window Functions, CTEs, and Reading a Query Plan (Day 2 of 30)
 author: Krishna Prasad Chapagain
 date: 2026-11-21
