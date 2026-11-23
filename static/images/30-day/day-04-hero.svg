@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2736" height="912" viewBox="0 0 2736 912">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="streamA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.95"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="streamB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.9"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="merged" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.85"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="2736" height="912" fill="url(#bg)"/>
+  <g opacity="0.5">
+    <circle cx="2500" cy="760" r="280" fill="#38bdf8" opacity="0.10"/>
+    <circle cx="220" cy="140" r="260" fill="#2dd4bf" opacity="0.12"/>
+  </g>
+  <!-- two streams converge into one -->
+  <path d="M-40,180 C700,80 1100,300 1700,400 C2100,460 2500,440 2780,420 L2780,500 C2500,520 2100,540 1700,480 C1100,380 700,160 -40,260 Z" fill="url(#streamA)"/>
+  <path d="M-40,700 C700,800 1100,580 1700,480 C2100,430 2500,450 2780,460 L2780,540 C2500,550 2100,560 1700,560 C1100,660 700,880 -40,780 Z" fill="url(#streamB)"/>
+  <path d="M1700,430 C2100,420 2500,430 2780,420 L2780,540 C2500,550 2100,550 1700,540 C1900,490 1900,480 1700,430 Z" fill="url(#merged)"/>
+  <!-- row ticks: two orderings becoming one -->
+  <g fill="#ffffff" opacity="0.35">
+    <rect x="300" y="150" width="10" height="70" rx="5"/><rect x="440" y="130" width="10" height="90" rx="5"/>
+    <rect x="580" y="160" width="10" height="60" rx="5"/><rect x="720" y="140" width="10" height="80" rx="5"/>
+    <rect x="300" y="700" width="10" height="70" rx="5"/><rect x="440" y="720" width="10" height="60" rx="5"/>
+    <rect x="580" y="690" width="10" height="85" rx="5"/><rect x="720" y="710" width="10" height="65" rx="5"/>
+    <rect x="2100" y="430" width="10" height="70" rx="5"/><rect x="2240" y="420" width="10" height="85" rx="5"/>
+    <rect x="2380" y="435" width="10" height="65" rx="5"/><rect x="2520" y="425" width="10" height="80" rx="5"/>
+  </g>
+  <!-- checkmark dots: tests along the merged stream -->
+  <g fill="#2dd4bf" opacity="0.8">
+    <circle cx="1900" cy="480" r="16"/><circle cx="2150" cy="470" r="16"/><circle cx="2400" cy="475" r="16"/>
+  </g>
+  <g stroke="#0f172a" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <path d="M1893,480 l5,6 l9,-12"/><path d="M2143,470 l5,6 l9,-12"/><path d="M2393,475 l5,6 l9,-12"/>
+  </g>
+</svg>

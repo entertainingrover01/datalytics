@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="1200" height="580" fill="#ffffff"/>
+  <text x="600" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Same Task, Two Engines: pandas vs Polars</text>
+  <text x="600" y="62" text-anchor="middle" font-size="15" fill="#64748b">Clean the 8-row taxi sample, dedupe it, average fare by zone — 6 rows survive either way</text>
+
+  <!-- pandas column -->
+  <rect x="30" y="90" width="550" height="380" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="305" y="122" text-anchor="middle" font-size="18" font-weight="700" fill="#0c4a6e">pandas — eager, step by step</text>
+  <text x="305" y="146" text-anchor="middle" font-size="13" fill="#64748b">Every line runs immediately and builds a new DataFrame</text>
+  <g font-size="14" fill="#0f172a">
+    <rect x="60" y="165" width="490" height="40" rx="8" fill="#ffffff" stroke="#0284c7"/><text x="305" y="190" text-anchor="middle" font-family="monospace">pd.read_csv("trips.csv")  ->  runs now, 8 rows</text>
+    <rect x="60" y="215" width="490" height="40" rx="8" fill="#ffffff" stroke="#0284c7"/><text x="305" y="240" text-anchor="middle" font-family="monospace">df[fare &gt; 0 &amp; ...]  ->  runs now, 7 rows</text>
+    <rect x="60" y="265" width="490" height="40" rx="8" fill="#ffffff" stroke="#0284c7"/><text x="305" y="290" text-anchor="middle" font-family="monospace">.drop_duplicates(...)  ->  runs now, 6 rows</text>
+    <rect x="60" y="315" width="490" height="40" rx="8" fill="#ffffff" stroke="#0284c7"/><text x="305" y="340" text-anchor="middle" font-family="monospace">.groupby("pu_zone").mean()  ->  runs now</text>
+  </g>
+  <text x="305" y="392" text-anchor="middle" font-size="13" fill="#334155">Engine: NumPy / C · In-memory, one thread per op</text>
+  <text x="305" y="416" text-anchor="middle" font-size="13" fill="#334155">Parquet: needs pyarrow installed separately</text>
+  <text x="305" y="444" text-anchor="middle" font-size="13" font-weight="700" fill="#0c4a6e">2M-row filter + groupby: 113 ms (median)</text>
+
+  <!-- polars column -->
+  <rect x="620" y="90" width="550" height="380" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="895" y="122" text-anchor="middle" font-size="18" font-weight="700" fill="#78350f">Polars — lazy plan, then one run</text>
+  <text x="895" y="146" text-anchor="middle" font-size="13" fill="#64748b">Nothing runs until .collect() — the plan is optimised first</text>
+  <g font-size="14" fill="#0f172a">
+    <rect x="650" y="165" width="490" height="40" rx="8" fill="#ffffff" stroke="#b45309"/><text x="895" y="190" text-anchor="middle" font-family="monospace">pl.scan_csv("trips.csv")  ->  plan only</text>
+    <rect x="650" y="215" width="490" height="40" rx="8" fill="#ffffff" stroke="#b45309"/><text x="895" y="240" text-anchor="middle" font-family="monospace">.filter(fare &gt; 0 &amp; ...)  ->  plan only</text>
+    <rect x="650" y="265" width="490" height="40" rx="8" fill="#ffffff" stroke="#b45309"/><text x="895" y="290" text-anchor="middle" font-family="monospace">.unique(...)  ->  plan only</text>
+    <rect x="650" y="315" width="490" height="40" rx="8" fill="#fffbeb" stroke="#b45309" stroke-width="2.5"/><text x="895" y="340" text-anchor="middle" font-family="monospace" font-weight="700">.collect()  ->  optimised, runs once</text>
+  </g>
+  <text x="895" y="392" text-anchor="middle" font-size="13" fill="#334155">Engine: Rust, multithreaded · Filter pushdown, like SQL</text>
+  <text x="895" y="416" text-anchor="middle" font-size="13" fill="#334155">Parquet: built in — no extra install</text>
+  <text x="895" y="444" text-anchor="middle" font-size="13" font-weight="700" fill="#78350f">Same 2M-row job, lazy: 13 ms (median)</text>
+
+  <text x="600" y="510" text-anchor="middle" font-size="14" fill="#64748b">Both give identical answers on the taxi sample (avg fare: zone 132: $16.50, 170: $27.00, 236: $8.00).</text>
+  <text x="600" y="536" text-anchor="middle" font-size="14" fill="#64748b">Timings: median of 5 runs on this machine — a micro-benchmark, not a verdict. Pick on workflow, not one number.</text>
+</svg>
