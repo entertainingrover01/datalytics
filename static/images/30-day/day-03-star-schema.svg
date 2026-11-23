@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="1200" height="700" fill="#ffffff"/>
+<text x="600" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Star Schema: NYC Taxi Trips</text>
+<text x="600" y="58" text-anchor="middle" font-size="14" fill="#64748b">One fact table, one row per trip — surrounded by the dimensions that describe it</text>
+<rect x="30" y="85" width="310" height="132" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+<rect x="30" y="85" width="310" height="36" rx="10" fill="#e0f2fe"/>
+<rect x="30" y="111" width="310" height="10" fill="#e0f2fe"/>
+<line x1="30" y1="121" x2="340" y2="121" stroke="#0284c7" stroke-width="1.5"/>
+<text x="44" y="109" font-size="16" font-weight="700" fill="#0c4a6e">dim_vendor</text>
+<text x="44" y="143" font-size="14" font-weight="700" fill="#0f172a">vendor_key</text>
+<text x="326" y="143" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">PK</text>
+<text x="44" y="173" font-size="14" font-weight="400" fill="#0f172a">vendor_id</text>
+<text x="44" y="203" font-size="14" font-weight="400" fill="#0f172a">vendor_name</text>
+<rect x="860" y="85" width="310" height="222" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+<rect x="860" y="85" width="310" height="36" rx="10" fill="#e0f2fe"/>
+<rect x="860" y="111" width="310" height="10" fill="#e0f2fe"/>
+<line x1="860" y1="121" x2="1170" y2="121" stroke="#0284c7" stroke-width="1.5"/>
+<text x="874" y="109" font-size="16" font-weight="700" fill="#0c4a6e">dim_date</text>
+<text x="874" y="143" font-size="14" font-weight="700" fill="#0f172a">date_key</text>
+<text x="1156" y="143" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">PK</text>
+<text x="874" y="173" font-size="14" font-weight="400" fill="#0f172a">full_date</text>
+<text x="874" y="203" font-size="14" font-weight="400" fill="#0f172a">day_of_week</text>
+<text x="874" y="233" font-size="14" font-weight="400" fill="#0f172a">month</text>
+<text x="874" y="263" font-size="14" font-weight="400" fill="#0f172a">year</text>
+<text x="874" y="293" font-size="14" font-weight="400" fill="#0f172a">is_weekend</text>
+<rect x="30" y="470" width="310" height="162" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+<rect x="30" y="470" width="310" height="36" rx="10" fill="#e0f2fe"/>
+<rect x="30" y="496" width="310" height="10" fill="#e0f2fe"/>
+<line x1="30" y1="506" x2="340" y2="506" stroke="#0284c7" stroke-width="1.5"/>
+<text x="44" y="494" font-size="16" font-weight="700" fill="#0c4a6e">dim_zone</text>
+<text x="44" y="528" font-size="14" font-weight="700" fill="#0f172a">zone_key</text>
+<text x="326" y="528" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">PK</text>
+<text x="44" y="558" font-size="14" font-weight="400" fill="#0f172a">zone_id</text>
+<text x="44" y="588" font-size="14" font-weight="400" fill="#0f172a">borough</text>
+<text x="44" y="618" font-size="14" font-weight="400" fill="#0f172a">zone_name</text>
+<rect x="445" y="230" width="310" height="312" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<rect x="445" y="230" width="310" height="36" rx="10" fill="#fef3c7"/>
+<rect x="445" y="256" width="310" height="10" fill="#fef3c7"/>
+<line x1="445" y1="266" x2="755" y2="266" stroke="#b45309" stroke-width="1.5"/>
+<text x="459" y="254" font-size="16" font-weight="700" fill="#78350f">fact_trips</text>
+<text x="459" y="288" font-size="14" font-weight="700" fill="#0f172a">trip_key</text>
+<text x="741" y="288" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">PK</text>
+<text x="459" y="318" font-size="14" font-weight="700" fill="#0f172a">vendor_key</text>
+<text x="741" y="318" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">FK</text>
+<text x="459" y="348" font-size="14" font-weight="700" fill="#0f172a">pickup_zone_key</text>
+<text x="741" y="348" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">FK</text>
+<text x="459" y="378" font-size="14" font-weight="700" fill="#0f172a">dropoff_zone_key</text>
+<text x="741" y="378" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">FK</text>
+<text x="459" y="408" font-size="14" font-weight="700" fill="#0f172a">date_key</text>
+<text x="741" y="408" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">FK</text>
+<text x="459" y="438" font-size="14" font-weight="400" fill="#0f172a">passengers</text>
+<text x="741" y="438" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">MEASURE</text>
+<text x="459" y="468" font-size="14" font-weight="400" fill="#0f172a">distance_mi</text>
+<text x="741" y="468" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">MEASURE</text>
+<text x="459" y="498" font-size="14" font-weight="400" fill="#0f172a">fare</text>
+<text x="741" y="498" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">MEASURE</text>
+<text x="459" y="528" font-size="14" font-weight="400" fill="#0f172a">trip_minutes</text>
+<text x="741" y="528" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">MEASURE</text>
+<line x1="445" y1="300" x2="340" y2="150" stroke="#94a3b8" stroke-width="2"/><text x="352" y="125" text-anchor="start" font-size="13" font-weight="700" fill="#475569">vendor_key</text>
+<line x1="755" y1="300" x2="860" y2="175" stroke="#94a3b8" stroke-width="2"/><text x="848" y="125" text-anchor="end" font-size="13" font-weight="700" fill="#475569">date_key</text>
+<line x1="445" y1="465" x2="340" y2="520" stroke="#94a3b8" stroke-width="2"/><text x="392" y="458" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">pickup_zone_key</text>
+<line x1="445" y1="525" x2="340" y2="585" stroke="#94a3b8" stroke-width="2"/><text x="396" y="612" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">dropoff_zone_key</text>
+<rect x="860" y="470" width="310" height="168" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="1015" y="500" text-anchor="middle" font-size="16" font-weight="700" fill="#134e4a">One table, two roles</text>
+<text x="1015" y="528" text-anchor="middle" font-size="13" fill="#334155">dim_zone is joined twice: once as</text>
+<text x="1015" y="547" text-anchor="middle" font-size="13" fill="#334155">the pickup zone, once as the</text>
+<text x="1015" y="566" text-anchor="middle" font-size="13" fill="#334155">dropoff zone. Same table, two</text>
+<text x="1015" y="585" text-anchor="middle" font-size="13" fill="#334155">foreign keys — a role-playing</text>
+<text x="1015" y="604" text-anchor="middle" font-size="13" fill="#334155">dimension. No second copy of</text>
+<text x="1015" y="623" text-anchor="middle" font-size="13" fill="#334155">the zone data is needed.</text>
+<text x="600" y="682" text-anchor="middle" font-size="14" fill="#64748b">Grain: one row per trip. Every join is a single hop from the fact table.</text>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="1200" height="760" fill="#ffffff"/>
+<text x="600" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Data Vault: the Same Taxi Data, Modelled for Change</text>
+<text x="600" y="58" text-anchor="middle" font-size="14" fill="#64748b">Hubs hold business keys · Links hold relationships · Satellites hold the descriptive attributes</text>
+<rect x="330" y="76" width="16" height="16" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<text x="352" y="89" font-size="13" fill="#0f172a">Hub — business key</text>
+<rect x="520" y="76" width="16" height="16" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="542" y="89" font-size="13" fill="#0f172a">Link — relationship</text>
+<rect x="700" y="76" width="16" height="16" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="722" y="89" font-size="13" fill="#0f172a">Satellite — attributes + history</text>
+<rect x="30" y="110" width="310" height="102" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+<rect x="30" y="110" width="310" height="36" rx="10" fill="#e0f2fe"/>
+<rect x="30" y="136" width="310" height="10" fill="#e0f2fe"/>
+<line x1="30" y1="146" x2="340" y2="146" stroke="#0284c7" stroke-width="1.5"/>
+<text x="44" y="134" font-size="16" font-weight="700" fill="#0c4a6e">HUB_VENDOR</text>
+<text x="44" y="168" font-size="14" font-weight="700" fill="#0f172a">vendor_hash_key</text>
+<text x="326" y="168" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">PK</text>
+<text x="44" y="198" font-size="14" font-weight="400" fill="#0f172a">vendor_id</text>
+<text x="326" y="198" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">BK</text>
+<rect x="445" y="110" width="310" height="102" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+<rect x="445" y="110" width="310" height="36" rx="10" fill="#e0f2fe"/>
+<rect x="445" y="136" width="310" height="10" fill="#e0f2fe"/>
+<line x1="445" y1="146" x2="755" y2="146" stroke="#0284c7" stroke-width="1.5"/>
+<text x="459" y="134" font-size="16" font-weight="700" fill="#0c4a6e">HUB_ZONE</text>
+<text x="459" y="168" font-size="14" font-weight="700" fill="#0f172a">zone_hash_key</text>
+<text x="741" y="168" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">PK</text>
+<text x="459" y="198" font-size="14" font-weight="400" fill="#0f172a">zone_id</text>
+<text x="741" y="198" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">BK</text>
+<rect x="860" y="110" width="310" height="102" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+<rect x="860" y="110" width="310" height="36" rx="10" fill="#e0f2fe"/>
+<rect x="860" y="136" width="310" height="10" fill="#e0f2fe"/>
+<line x1="860" y1="146" x2="1170" y2="146" stroke="#0284c7" stroke-width="1.5"/>
+<text x="874" y="134" font-size="16" font-weight="700" fill="#0c4a6e">HUB_TRIP</text>
+<text x="874" y="168" font-size="14" font-weight="700" fill="#0f172a">trip_hash_key</text>
+<text x="1156" y="168" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">PK</text>
+<text x="874" y="198" font-size="14" font-weight="400" fill="#0f172a">trip_id</text>
+<text x="1156" y="198" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">BK</text>
+<rect x="445" y="280" width="310" height="192" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<rect x="445" y="280" width="310" height="36" rx="10" fill="#fef3c7"/>
+<rect x="445" y="306" width="310" height="10" fill="#fef3c7"/>
+<line x1="445" y1="316" x2="755" y2="316" stroke="#b45309" stroke-width="1.5"/>
+<text x="459" y="304" font-size="16" font-weight="700" fill="#78350f">LINK_TRIP</text>
+<text x="459" y="338" font-size="14" font-weight="700" fill="#0f172a">link_hash_key</text>
+<text x="741" y="338" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">PK</text>
+<text x="459" y="368" font-size="14" font-weight="700" fill="#0f172a">vendor_hash_key</text>
+<text x="741" y="368" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">FK</text>
+<text x="459" y="398" font-size="14" font-weight="700" fill="#0f172a">pickup_zone_hash_key</text>
+<text x="741" y="398" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">FK</text>
+<text x="459" y="428" font-size="14" font-weight="700" fill="#0f172a">dropoff_zone_hash_key</text>
+<text x="741" y="428" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">FK</text>
+<text x="459" y="458" font-size="14" font-weight="700" fill="#0f172a">trip_hash_key</text>
+<text x="741" y="458" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">FK</text>
+<rect x="30" y="480" width="310" height="162" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+<rect x="30" y="480" width="310" height="36" rx="10" fill="#ccfbf1"/>
+<rect x="30" y="506" width="310" height="10" fill="#ccfbf1"/>
+<line x1="30" y1="516" x2="340" y2="516" stroke="#0d9488" stroke-width="1.5"/>
+<text x="44" y="504" font-size="16" font-weight="700" fill="#134e4a">SAT_VENDOR</text>
+<text x="44" y="538" font-size="14" font-weight="700" fill="#0f172a">vendor_hash_key</text>
+<text x="326" y="538" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">FK</text>
+<text x="44" y="568" font-size="14" font-weight="400" fill="#0f172a">vendor_name</text>
+<text x="44" y="598" font-size="14" font-weight="400" fill="#0f172a">load_date</text>
+<text x="44" y="628" font-size="14" font-weight="400" fill="#0f172a">record_source</text>
+<rect x="445" y="480" width="310" height="222" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+<rect x="445" y="480" width="310" height="36" rx="10" fill="#ccfbf1"/>
+<rect x="445" y="506" width="310" height="10" fill="#ccfbf1"/>
+<line x1="445" y1="516" x2="755" y2="516" stroke="#0d9488" stroke-width="1.5"/>
+<text x="459" y="504" font-size="16" font-weight="700" fill="#134e4a">SAT_TRIP</text>
+<text x="459" y="538" font-size="14" font-weight="700" fill="#0f172a">link_hash_key</text>
+<text x="741" y="538" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">FK</text>
+<text x="459" y="568" font-size="14" font-weight="400" fill="#0f172a">passengers</text>
+<text x="459" y="598" font-size="14" font-weight="400" fill="#0f172a">distance_mi</text>
+<text x="459" y="628" font-size="14" font-weight="400" fill="#0f172a">fare</text>
+<text x="459" y="658" font-size="14" font-weight="400" fill="#0f172a">pickup</text>
+<text x="459" y="688" font-size="14" font-weight="400" fill="#0f172a">dropoff</text>
+<rect x="860" y="480" width="310" height="192" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+<rect x="860" y="480" width="310" height="36" rx="10" fill="#ccfbf1"/>
+<rect x="860" y="506" width="310" height="10" fill="#ccfbf1"/>
+<line x1="860" y1="516" x2="1170" y2="516" stroke="#0d9488" stroke-width="1.5"/>
+<text x="874" y="504" font-size="16" font-weight="700" fill="#134e4a">SAT_ZONE</text>
+<text x="874" y="538" font-size="14" font-weight="700" fill="#0f172a">zone_hash_key</text>
+<text x="1156" y="538" text-anchor="end" font-size="12" font-weight="700" fill="#64748b">FK</text>
+<text x="874" y="568" font-size="14" font-weight="400" fill="#0f172a">borough</text>
+<text x="874" y="598" font-size="14" font-weight="400" fill="#0f172a">zone_name</text>
+<text x="874" y="628" font-size="14" font-weight="400" fill="#0f172a">load_date</text>
+<text x="874" y="658" font-size="14" font-weight="400" fill="#0f172a">record_source</text>
+<line x1="185" y1="212" x2="520" y2="280" stroke="#94a3b8" stroke-width="2"/>
+<line x1="600" y1="212" x2="600" y2="280" stroke="#94a3b8" stroke-width="2"/>
+<line x1="1015" y1="212" x2="680" y2="280" stroke="#94a3b8" stroke-width="2"/>
+<line x1="185" y1="212" x2="185" y2="480" stroke="#0d9488" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="600" y1="472" x2="600" y2="480" stroke="#0d9488" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="1015" y1="212" x2="1015" y2="480" stroke="#0d9488" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="600" y="742" text-anchor="middle" font-size="14" fill="#64748b">New source? Add a hub and a satellite — the existing tables never change shape.</text>
+</svg>

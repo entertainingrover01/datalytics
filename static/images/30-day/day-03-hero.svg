@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="533" viewBox="0 0 1600 533">
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#134e4a"/>
+    </linearGradient>
+    <linearGradient id="band1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.55"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="band2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.5"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.55"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect width="1600" height="533" fill="url(#bg)"/>
+<path d="M-40,120 C500,40 1100,220 1640,90 L1640,150 C1100,280 500,100 -40,180 Z" fill="url(#band1)"/>
+<path d="M-40,400 C500,320 1100,500 1640,380 L1640,440 C1100,560 500,380 -40,460 Z" fill="url(#band2)"/>
+<circle cx="800" cy="266" r="150" fill="url(#glow)"/>
+<line x1="800" y1="266" x2="430" y2="130" stroke="#38bdf8" stroke-width="2.5" stroke-opacity="0.65"/>
+<line x1="800" y1="266" x2="1180" y2="120" stroke="#f59e0b" stroke-width="2.5" stroke-opacity="0.65"/>
+<line x1="800" y1="266" x2="1300" y2="300" stroke="#2dd4bf" stroke-width="2.5" stroke-opacity="0.65"/>
+<line x1="800" y1="266" x2="1150" y2="430" stroke="#38bdf8" stroke-width="2.5" stroke-opacity="0.65"/>
+<line x1="800" y1="266" x2="620" y2="440" stroke="#f59e0b" stroke-width="2.5" stroke-opacity="0.65"/>
+<line x1="800" y1="266" x2="330" y2="330" stroke="#2dd4bf" stroke-width="2.5" stroke-opacity="0.65"/>
+<line x1="800" y1="266" x2="800" y2="90" stroke="#38bdf8" stroke-width="2.5" stroke-opacity="0.65"/>
+<line x1="800" y1="266" x2="980" y2="200" stroke="#f59e0b" stroke-width="2.5" stroke-opacity="0.65"/>
+<circle cx="430" cy="130" r="20" fill="#38bdf8" fill-opacity="0.9"/>
+<circle cx="430" cy="130" r="27" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.5"/>
+<circle cx="1180" cy="120" r="16" fill="#f59e0b" fill-opacity="0.9"/>
+<circle cx="1180" cy="120" r="23" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-opacity="0.5"/>
+<circle cx="1300" cy="300" r="22" fill="#2dd4bf" fill-opacity="0.9"/>
+<circle cx="1300" cy="300" r="29" fill="none" stroke="#2dd4bf" stroke-width="1.5" stroke-opacity="0.5"/>
+<circle cx="1150" cy="430" r="14" fill="#38bdf8" fill-opacity="0.9"/>
+<circle cx="1150" cy="430" r="21" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.5"/>
+<circle cx="620" cy="440" r="18" fill="#f59e0b" fill-opacity="0.9"/>
+<circle cx="620" cy="440" r="25" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-opacity="0.5"/>
+<circle cx="330" cy="330" r="14" fill="#2dd4bf" fill-opacity="0.9"/>
+<circle cx="330" cy="330" r="21" fill="none" stroke="#2dd4bf" stroke-width="1.5" stroke-opacity="0.5"/>
+<circle cx="800" cy="90" r="12" fill="#38bdf8" fill-opacity="0.9"/>
+<circle cx="800" cy="90" r="19" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.5"/>
+<circle cx="980" cy="200" r="10" fill="#f59e0b" fill-opacity="0.9"/>
+<circle cx="980" cy="200" r="17" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-opacity="0.5"/>
+<circle cx="800" cy="266" r="34" fill="#2dd4bf"/>
+<circle cx="800" cy="266" r="34" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.7"/>
+<circle cx="800" cy="266" r="46" fill="none" stroke="#2dd4bf" stroke-width="1.5" stroke-opacity="0.6"/>
+</svg>
