@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="1200" height="640" fill="#ffffff"/>
+  <text x="600" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Medallion Layers as Folders in the Lake</text>
+  <text x="600" y="62" text-anchor="middle" font-size="15" fill="#64748b">Each layer is a prefix — a promise about what the files inside it contain</text>
+
+  <!-- bronze -->
+  <rect x="60" y="90" width="1080" height="140" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="90" y="130" font-size="18" font-weight="700" fill="#78350f">bronze — raw, as it arrived</text>
+  <text x="90" y="158" font-size="14" fill="#334155">lake/bronze/trips/ingested_at=2026-11-20/trips.csv</text>
+  <text x="90" y="186" font-size="14" fill="#334155">8 rows, duplicate and bad fare included — nothing was changed</text>
+  <text x="90" y="212" font-size="14" font-weight="700" fill="#78350f">Promise: rebuild anything from here</text>
+
+  <!-- silver -->
+  <rect x="60" y="255" width="1080" height="140" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="90" y="295" font-size="18" font-weight="700" fill="#0c4a6e">silver — cleaned and typed</text>
+  <text x="90" y="323" font-size="14" fill="#334155">lake/silver/trips/pickup_date=2026-11-01/pu_zone=132/00000000.parquet</text>
+  <text x="90" y="351" font-size="14" fill="#334155">6 rows after the Day 2 cleaning rules — partitioned Parquet, not one CSV</text>
+  <text x="90" y="377" font-size="14" font-weight="700" fill="#0c4a6e">Promise: the cleaning rules ran</text>
+
+  <!-- gold -->
+  <rect x="60" y="420" width="1080" height="140" rx="12" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+  <text x="90" y="460" font-size="18" font-weight="700" fill="#134e4a">gold — modelled for questions</text>
+  <text x="90" y="488" font-size="14" fill="#334155">lake/gold/fact_trips/ — the Day 3 star schema, stored as files</text>
+  <text x="90" y="516" font-size="14" fill="#334155">Revenue by zone and day: $35.50 / $8.00 / $30.50 / $27.00, total $101.00</text>
+  <text x="90" y="542" font-size="14" font-weight="700" fill="#134e4a">Promise: shaped for a question</text>
+
+  <!-- flow arrows -->
+  <g fill="#64748b">
+    <polygon points="600,238 588,238 600,254 612,238"/>
+    <polygon points="600,403 588,403 600,419 612,403"/>
+  </g>
+  <text x="600" y="600" text-anchor="middle" font-size="14" fill="#64748b">A wrong number? Walk down one layer at a time until a promise breaks.</text>
+</svg>

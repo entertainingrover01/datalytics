@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2736" height="912" viewBox="0 0 2736 912">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="streamA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.95"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="streamB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.9"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="streamC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.85"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="2736" height="912" fill="url(#bg)"/>
+  <g opacity="0.5">
+    <circle cx="2500" cy="760" r="280" fill="#38bdf8" opacity="0.10"/>
+    <circle cx="220" cy="140" r="260" fill="#2dd4bf" opacity="0.12"/>
+  </g>
+  <!-- three streams flow in from the left -->
+  <path d="M-40,150 C700,60 1100,260 1600,360 C1900,420 2200,400 2780,380 L2780,450 C2200,470 1900,490 1600,430 C1100,330 700,130 -40,220 Z" fill="url(#streamA)"/>
+  <path d="M-40,480 C700,400 1100,560 1600,520 C1900,500 2200,520 2780,510 L2780,580 C2200,590 1900,570 1600,590 C1100,630 700,470 -40,550 Z" fill="url(#streamB)"/>
+  <path d="M-40,760 C700,830 1100,680 1600,660 C1900,650 2200,660 2780,650 L2780,720 C2200,730 1900,720 1600,730 C1100,750 700,900 -40,830 Z" fill="url(#streamC)"/>
+  <!-- partitioned blocks: the lake, split into a grid -->
+  <g stroke="#ffffff" stroke-width="3" stroke-opacity="0.55">
+    <rect x="1780" y="120" width="760" height="620" rx="16" fill="#0f172a" fill-opacity="0.45"/>
+    <line x1="2033" y1="120" x2="2033" y2="740"/>
+    <line x1="2286" y1="120" x2="2286" y2="740"/>
+    <line x1="1780" y1="326" x2="2540" y2="326"/>
+    <line x1="1780" y1="533" x2="2540" y2="533"/>
+  </g>
+  <g fill="#2dd4bf" opacity="0.85">
+    <rect x="1800" y="140" width="213" height="166" rx="10"/>
+    <rect x="2306" y="140" width="213" height="166" rx="10"/>
+  </g>
+  <g fill="#f59e0b" opacity="0.85">
+    <rect x="2053" y="346" width="213" height="167" rx="10"/>
+    <rect x="1800" y="553" width="213" height="167" rx="10"/>
+  </g>
+  <g fill="#38bdf8" opacity="0.85">
+    <rect x="2053" y="140" width="213" height="166" rx="10"/>
+    <rect x="2306" y="553" width="213" height="167" rx="10"/>
+  </g>
+  <g fill="#ffffff" opacity="0.35">
+    <rect x="300" y="130" width="10" height="70" rx="5"/><rect x="440" y="110" width="10" height="90" rx="5"/>
+    <rect x="580" y="140" width="10" height="60" rx="5"/><rect x="720" y="120" width="10" height="80" rx="5"/>
+    <rect x="300" y="470" width="10" height="70" rx="5"/><rect x="440" y="490" width="10" height="60" rx="5"/>
+    <rect x="580" y="460" width="10" height="85" rx="5"/><rect x="720" y="480" width="10" height="65" rx="5"/>
+  </g>
+</svg>
