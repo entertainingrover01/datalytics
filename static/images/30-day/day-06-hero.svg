@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="533" viewBox="0 0 1600 533">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#134e4a"/>
+    </linearGradient>
+    <linearGradient id="streamA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.95"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="streamB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.9"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="streamC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.85"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="533" fill="url(#bg)"/>
+  <g opacity="0.5">
+    <circle cx="1450" cy="440" r="170" fill="#38bdf8" opacity="0.10"/>
+    <circle cx="130" cy="80" r="150" fill="#2dd4bf" opacity="0.12"/>
+  </g>
+  <!-- three streams flow in from the left -->
+  <path d="M-40,90 C400,40 650,150 950,210 C1150,250 1300,230 1640,220 L1640,265 C1300,275 1150,295 950,255 C650,195 400,85 -40,135 Z" fill="url(#streamA)"/>
+  <path d="M-40,280 C400,230 650,320 950,300 C1150,290 1300,300 1640,295 L1640,340 C1300,345 1150,335 950,345 C650,365 400,275 -40,325 Z" fill="url(#streamB)"/>
+  <path d="M-40,440 C400,480 650,390 950,385 C1150,380 1300,385 1640,380 L1640,425 C1300,430 1150,425 950,430 C650,435 400,525 -40,485 Z" fill="url(#streamC)"/>
+  <!-- the gate: a watermark line the streams pass through -->
+  <g stroke="#ffffff" stroke-width="3" stroke-opacity="0.7">
+    <line x1="980" y1="60" x2="980" y2="480" stroke-dasharray="14 10"/>
+  </g>
+  <circle cx="980" cy="270" r="26" fill="#f59e0b"/>
+  <circle cx="980" cy="270" r="26" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="0.8"/>
+  <!-- partitioned blocks: the lake on the right -->
+  <g stroke="#ffffff" stroke-width="3" stroke-opacity="0.55">
+    <rect x="1060" y="90" width="440" height="360" rx="16" fill="#0f172a" fill-opacity="0.45"/>
+    <line x1="1206" y1="90" x2="1206" y2="450"/>
+    <line x1="1353" y1="90" x2="1353" y2="450"/>
+    <line x1="1060" y1="210" x2="1500" y2="210"/>
+    <line x1="1060" y1="330" x2="1500" y2="330"/>
+  </g>
+  <!-- one small block held back before the gate: the late row -->
+  <rect x="830" y="400" width="90" height="56" rx="10" fill="#f59e0b" fill-opacity="0.85"/>
+</svg>

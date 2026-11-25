@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="1200" height="600" fill="#ffffff"/>
+  <text x="600" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">The Watermark: Nov 2, 18:45 — Everything Before It Is Done</text>
+  <text x="600" y="62" text-anchor="middle" font-size="15" fill="#64748b">A new batch arrives on Nov 3. The watermark decides, row by row, what loads and what waits.</text>
+
+  <!-- timeline -->
+  <line x1="100" y1="300" x2="1100" y2="300" stroke="#0f172a" stroke-width="4"/>
+  <g font-size="14" fill="#0f172a" text-anchor="middle">
+    <circle cx="180" cy="300" r="9" fill="#16a34a"/><text x="180" y="340">Nov 1</text>
+    <circle cx="480" cy="300" r="9" fill="#16a34a"/><text x="480" y="340">Nov 2</text>
+    <circle cx="780" cy="300" r="9" fill="#0284c7"/><text x="780" y="340">Nov 3</text>
+    <circle cx="1020" cy="300" r="9" fill="#94a3b8"/><text x="1020" y="340">Nov 4</text>
+  </g>
+
+  <!-- watermark gate -->
+  <g>
+    <line x1="560" y1="150" x2="560" y2="430" stroke="#f59e0b" stroke-width="4" stroke-dasharray="12 8"/>
+    <rect x="470" y="110" width="180" height="40" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+    <text x="560" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">WATERMARK</text>
+    <text x="560" y="470" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">Nov 2, 18:45</text>
+  </g>
+
+  <!-- loaded zone -->
+  <rect x="100" y="180" width="420" height="70" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="310" y="210" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">ALREADY LOADED — 6 rows, $101.00</text>
+  <text x="310" y="234" text-anchor="middle" font-size="14" fill="#334155">Skipped on every future run</text>
+
+  <!-- new zone -->
+  <rect x="620" y="180" width="420" height="70" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="830" y="210" text-anchor="middle" font-size="16" font-weight="700" fill="#0c4a6e">NEW — 2 rows load, $25.50</text>
+  <text x="830" y="234" text-anchor="middle" font-size="14" fill="#334155">Nov 3 trips, after the watermark</text>
+
+  <!-- late row -->
+  <rect x="180" y="400" width="360" height="70" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="360" y="430" text-anchor="middle" font-size="16" font-weight="700" fill="#92400e">LATE — 1 row quarantined, $11.00</text>
+  <text x="360" y="454" text-anchor="middle" font-size="14" fill="#334155">Nov 1 trip, arrived Nov 3 — held in late.csv</text>
+
+  <!-- invalid row -->
+  <rect x="660" y="400" width="360" height="70" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="840" y="430" text-anchor="middle" font-size="16" font-weight="700" fill="#991b1b">INVALID — 1 row dead-lettered, −$3.00</text>
+  <text x="840" y="454" text-anchor="middle" font-size="14" fill="#334155">Negative fare — held in dead_letter.csv</text>
+
+  <text x="600" y="540" text-anchor="middle" font-size="14" fill="#64748b">After the load the watermark moves to Nov 3, 14:10 — and a re-run of the same batch loads 0 rows.</text>
+  <text x="600" y="566" text-anchor="middle" font-size="14" fill="#64748b">Nothing is ever silently dropped: late and invalid rows are files you can open, not rows that vanish.</text>
+</svg>
