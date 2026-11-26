@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="533" viewBox="0 0 1600 533">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#134e4a"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <linearGradient id="ice2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0f9ff"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#155e75"/><stop offset="1" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.32" r="0.55">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.28"/><stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="533" fill="url(#bg)"/>
+  <rect width="1600" height="533" fill="url(#glow)"/>
+  <!-- faint time ticks across the sky -->
+  <g stroke="#67e8f9" stroke-opacity="0.18" stroke-width="2">
+    <line x1="120" y1="60" x2="120" y2="84"/><line x1="240" y1="40" x2="240" y2="64"/>
+    <line x1="360" y1="70" x2="360" y2="94"/><line x1="480" y1="44" x2="480" y2="68"/>
+    <line x1="600" y1="66" x2="600" y2="90"/><line x1="720" y1="42" x2="720" y2="66"/>
+    <line x1="840" y1="68" x2="840" y2="92"/><line x1="960" y1="46" x2="960" y2="70"/>
+    <line x1="1080" y1="66" x2="1080" y2="90"/><line x1="1200" y1="44" x2="1200" y2="68"/>
+    <line x1="1320" y1="68" x2="1320" y2="92"/><line x1="1440" y1="48" x2="1440" y2="72"/>
+  </g>
+  <!-- clock face, upper right -->
+  <g transform="translate(1180,150)">
+    <circle r="118" fill="#0f172a" fill-opacity="0.55" stroke="#67e8f9" stroke-opacity="0.5" stroke-width="2"/>
+    <circle r="104" fill="none" stroke="#67e8f9" stroke-opacity="0.25" stroke-width="1"/>
+    <g stroke="#e0f2fe" stroke-width="3" stroke-linecap="round">
+      <line x1="0" y1="-96" x2="0" y2="-78"/><line x1="0" y1="78" x2="0" y2="96"/>
+      <line x1="-96" y1="0" x2="-78" y2="0"/><line x1="78" y1="0" x2="96" y2="0"/>
+    </g>
+    <g stroke="#e0f2fe" stroke-width="1.5" stroke-opacity="0.6">
+      <line x1="48" y1="-83" x2="40" y2="-70"/><line x1="83" y1="-48" x2="70" y2="-40"/>
+      <line x1="83" y1="48" x2="70" y2="40"/><line x1="48" y1="83" x2="40" y2="70"/>
+      <line x1="-48" y1="83" x2="-40" y2="70"/><line x1="-83" y1="48" x2="-70" y2="40"/>
+      <line x1="-83" y1="-48" x2="-70" y2="-40"/><line x1="-48" y1="-83" x2="-40" y2="-70"/>
+    </g>
+    <line x1="0" y1="0" x2="0" y2="-62" stroke="#f0f9ff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="52" y2="18" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+    <circle r="7" fill="#f0f9ff"/>
+  </g>
+  <!-- water -->
+  <rect y="360" width="1600" height="173" fill="url(#water)"/>
+  <g stroke="#67e8f9" stroke-opacity="0.25" stroke-width="2" fill="none">
+    <path d="M0,392 Q200,382 400,392 T800,392 T1200,392 T1600,392"/>
+    <path d="M0,430 Q200,420 400,430 T800,430 T1200,430 T1600,430" stroke-opacity="0.15"/>
+    <path d="M0,472 Q200,462 400,472 T800,472 T1200,472 T1600,472" stroke-opacity="0.1"/>
+  </g>
+  <!-- iceberg, left -->
+  <g>
+    <polygon points="180,362 330,150 470,300 560,362" fill="url(#ice)"/>
+    <polygon points="330,150 470,300 560,362 180,362" fill="#bae6fd" opacity="0.35"/>
+    <polygon points="330,150 400,362 180,362" fill="#ffffff" opacity="0.25"/>
+    <polygon points="560,362 700,260 830,362" fill="url(#ice2)"/>
+    <polygon points="830,362 920,300 1010,362" fill="url(#ice)" opacity="0.8"/>
+    <!-- submerged part -->
+    <polygon points="180,362 560,362 500,470 240,470" fill="#0e7490" opacity="0.55"/>
+    <polygon points="560,362 1010,362 940,440 640,440" fill="#155e75" opacity="0.5"/>
+  </g>
+  <!-- small berg, right -->
+  <g>
+    <polygon points="1380,362 1460,282 1540,362" fill="url(#ice2)" opacity="0.9"/>
+    <polygon points="1380,362 1540,362 1500,420 1420,420" fill="#0e7490" opacity="0.45"/>
+  </g>
+</svg>
