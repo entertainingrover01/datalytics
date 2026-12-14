@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+  <rect width="800" height="420" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#123">
+    <rect x="20" y="170" width="120" height="56" rx="10" fill="#2f80ed"/>
+    <text x="80" y="195" text-anchor="middle" fill="#fff">Ingest</text>
+    <text x="80" y="214" text-anchor="middle" fill="#fff" font-size="12">13 bronze rows</text>
+    <rect x="180" y="170" width="120" height="56" rx="10" fill="#27ae60"/>
+    <text x="240" y="195" text-anchor="middle" fill="#fff">Validate</text>
+    <text x="240" y="214" text-anchor="middle" fill="#fff" font-size="12">rows present?</text>
+    <polygon points="380,170 430,198 380,226 330,198" fill="#f2c94c"/>
+    <text x="380" y="203" text-anchor="middle" font-size="12">Choice</text>
+    <rect x="470" y="60" width="150" height="50" rx="10" fill="#56ccf2"/>
+    <text x="545" y="90" text-anchor="middle">Map Nov 1 (4)</text>
+    <rect x="470" y="173" width="150" height="50" rx="10" fill="#56ccf2"/>
+    <text x="545" y="203" text-anchor="middle">Map Nov 2 (3)</text>
+    <rect x="470" y="286" width="150" height="50" rx="10" fill="#56ccf2"/>
+    <text x="545" y="316" text-anchor="middle">Map Nov 3 (2)</text>
+    <rect x="660" y="173" width="120" height="50" rx="10" fill="#9b51e0"/>
+    <text x="720" y="195" text-anchor="middle" fill="#fff">Load Gold</text>
+    <text x="720" y="213" text-anchor="middle" fill="#fff" font-size="11">overwrite</text>
+    <rect x="660" y="286" width="120" height="50" rx="10" fill="#27ae60"/>
+    <text x="720" y="308" text-anchor="middle" fill="#fff">Reconcile</text>
+    <text x="720" y="326" text-anchor="middle" fill="#fff" font-size="11">$137.50</text>
+    <rect x="180" y="300" width="150" height="50" rx="10" fill="#eb5757"/>
+    <text x="255" y="322" text-anchor="middle" fill="#fff">Quarantine</text>
+    <text x="255" y="340" text-anchor="middle" fill="#fff" font-size="11">Catch path</text>
+    <g stroke="#123" stroke-width="2" fill="none">
+      <path d="M140 198 L180 198"/>
+      <path d="M300 198 L330 198"/>
+      <path d="M430 198 L470 198"/>
+      <path d="M430 190 C 450 120, 450 85, 470 85"/>
+      <path d="M430 206 C 450 280, 450 311, 470 311"/>
+      <path d="M620 85 C 660 85, 680 150, 690 173"/>
+      <path d="M620 198 L660 198"/>
+      <path d="M620 311 C 660 311, 690 300, 700 286"/>
+      <path d="M720 223 L720 286"/>
+      <path d="M240 226 L250 300"/>
+    </g>
+    <text x="545" y="140" text-anchor="middle" font-size="12" fill="#b7791f">retry x3, backoff 2s/4s/8s</text>
+    <text x="400" y="40" text-anchor="middle" font-size="16" font-weight="bold">Day 13 state machine: 13 transitions per successful run</text>
+    <text x="400" y="400" text-anchor="middle" font-size="12">Failure is a path in the diagram, not a surprise at 2 a.m.</text>
+  </g>
+</svg>

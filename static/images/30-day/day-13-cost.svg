@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340">
+  <rect width="800" height="340" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#123">
+    <text x="400" y="32" text-anchor="middle" font-size="16" font-weight="bold">Orchestration cost per month (us-east-1 list)</text>
+    <text x="20" y="90">Step Functions daily (390 transitions)</text>
+    <rect x="360" y="72" width="4" height="22" fill="#27ae60"/>
+    <text x="374" y="90">$0.00 (free tier)</text>
+    <text x="20" y="140">Step Functions hourly (9,360)</text>
+    <rect x="360" y="122" width="8" height="22" fill="#27ae60"/>
+    <text x="378" y="140">$0.13</text>
+    <text x="20" y="190">Step Functions 1,000/day (390,000)</text>
+    <rect x="360" y="172" width="40" height="22" fill="#2f80ed"/>
+    <text x="410" y="190">$9.65</text>
+    <text x="20" y="240">MWAA small environment floor</text>
+    <rect x="360" y="222" width="380" height="22" fill="#eb5757"/>
+    <text x="360" y="268">$357.70 before workers — running or idle</text>
+    <text x="400" y="315" text-anchor="middle" font-size="12">Serverless orchestration is pennies per run; MWAA buys the Airflow ecosystem.</text>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="1200" height="640" fill="#ffffff"/>
+  <text x="600" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Athena: the Query Engine Between the Lake and the Answer</text>
+  <text x="600" y="62" text-anchor="middle" font-size="15" fill="#64748b">No cluster — the engine visits the data; the workgroup checks the bill first</text>
+
+  <!-- S3 lake -->
+  <rect x="40" y="120" width="240" height="200" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="160" y="155" text-anchor="middle" font-size="17" font-weight="700" fill="#78350f">S3 lake</text>
+  <text x="160" y="185" text-anchor="middle" font-size="14" fill="#334155">trips_glue, 6 partitions</text>
+  <text x="160" y="212" text-anchor="middle" font-size="14" fill="#334155">9 rows, $137.50</text>
+  <text x="160" y="239" text-anchor="middle" font-size="14" fill="#334155">Parquet, Hive layout</text>
+  <text x="160" y="266" text-anchor="middle" font-size="14" fill="#334155">pickup_date / pu_zone</text>
+  <text x="160" y="300" text-anchor="middle" font-size="13" fill="#64748b">Catalog: taxi_db.trips_glue</text>
+
+  <!-- arrow 1 -->
+  <line x1="280" y1="220" x2="325" y2="220" stroke="#334155" stroke-width="2"/>
+  <polygon points="325,220 313,212 313,228" fill="#334155"/>
+
+  <!-- workgroup gate -->
+  <rect x="330" y="120" width="230" height="200" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="445" y="155" text-anchor="middle" font-size="17" font-weight="700" fill="#7f1d1d">Workgroup gate</text>
+  <text x="445" y="185" text-anchor="middle" font-size="14" fill="#334155">bytes_scanned_cutoff</text>
+  <text x="445" y="212" text-anchor="middle" font-size="14" fill="#334155">per query: 500 bytes</text>
+  <text x="445" y="239" text-anchor="middle" font-size="14" fill="#334155">(demo scale)</text>
+  <text x="445" y="266" text-anchor="middle" font-size="14" fill="#334155">over the limit = rejected</text>
+  <text x="445" y="300" text-anchor="middle" font-size="13" fill="#64748b">before anything is scanned</text>
+
+  <!-- arrow 2 -->
+  <line x1="560" y1="220" x2="605" y2="220" stroke="#334155" stroke-width="2"/>
+  <polygon points="605,220 593,212 593,228" fill="#334155"/>
+
+  <!-- Athena engine -->
+  <rect x="610" y="120" width="250" height="200" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="735" y="155" text-anchor="middle" font-size="17" font-weight="700" fill="#0c4a6e">Athena (Trino SQL)</text>
+  <text x="735" y="185" text-anchor="middle" font-size="14" fill="#334155">serverless, no cluster</text>
+  <text x="735" y="212" text-anchor="middle" font-size="14" fill="#334155">reads only the partitions</text>
+  <text x="735" y="239" text-anchor="middle" font-size="14" fill="#334155">and columns the query names</text>
+  <text x="735" y="266" text-anchor="middle" font-size="14" fill="#334155">$5.00 per TB scanned</text>
+  <text x="735" y="300" text-anchor="middle" font-size="13" fill="#64748b">10 MB minimum per query</text>
+
+  <!-- arrow 3 -->
+  <line x1="860" y1="220" x2="905" y2="220" stroke="#334155" stroke-width="2"/>
+  <polygon points="905,220 893,212 893,228" fill="#334155"/>
+
+  <!-- results -->
+  <rect x="910" y="120" width="250" height="200" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="1035" y="155" text-anchor="middle" font-size="17" font-weight="700" fill="#14532d">Results in S3</text>
+  <text x="1035" y="185" text-anchor="middle" font-size="14" fill="#334155">daily revenue, 3 rows</text>
+  <text x="1035" y="212" text-anchor="middle" font-size="14" fill="#334155">Nov 1: $54.50</text>
+  <text x="1035" y="239" text-anchor="middle" font-size="14" fill="#334155">Nov 2: $57.50</text>
+  <text x="1035" y="266" text-anchor="middle" font-size="14" fill="#334155">Nov 3: $25.50</text>
+  <text x="1035" y="300" text-anchor="middle" font-size="13" fill="#64748b">total still $137.50</text>
+
+  <!-- CTAS strip -->
+  <rect x="40" y="380" width="1120" height="120" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <text x="600" y="418" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">CTAS closes the loop: CREATE TABLE gold_daily_revenue AS (the same query)</text>
+  <text x="600" y="448" text-anchor="middle" font-size="14" fill="#334155">The aggregation runs once and lands in S3 as a 3-row Parquet table — the next thirty reads query gold, not the lake.</text>
+  <text x="600" y="476" text-anchor="middle" font-size="14" fill="#334155">One CTAS ($5.00 at 1 TB scale) + 30 gold reads (~$0.00) beats 30 raw-lake reads ($150.00).</text>
+
+  <!-- footer -->
+  <text x="600" y="560" text-anchor="middle" font-size="14" fill="#64748b">Athena never owns the data — S3 does. Athena is a visitor that bills by the byte, so the layout is the budget.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="533" viewBox="0 0 1600 533">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#14324f"/>
+    </linearGradient>
+    <linearGradient id="sA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.95"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="sB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.9"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="sC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.85"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="533" fill="url(#bg)"/>
+  <g opacity="0.5">
+    <circle cx="150" cy="450" r="180" fill="#38bdf8" opacity="0.10"/>
+    <circle cx="1480" cy="70" r="160" fill="#2dd4bf" opacity="0.12"/>
+  </g>
+  <!-- three streams flow left to right, narrowing as they pass through the lens -->
+  <path d="M-40,90 C400,40 650,150 950,210 C1150,250 1300,230 1640,220 L1640,260 C1300,270 1150,290 950,250 C650,190 400,80 -40,130 Z" fill="url(#sA)"/>
+  <path d="M-40,280 C400,230 650,320 950,300 C1150,290 1300,300 1640,295 L1640,335 C1300,340 1150,330 950,340 C650,360 400,270 -40,320 Z" fill="url(#sB)"/>
+  <path d="M-40,440 C400,480 650,400 950,390 C1150,385 1300,390 1640,385 L1640,425 C1300,430 1150,425 950,430 C650,440 400,520 -40,480 Z" fill="url(#sC)"/>
+  <!-- the query lens: a ring that focuses the streams -->
+  <g fill="none" stroke="#f8fafc" stroke-width="5" stroke-opacity="0.8">
+    <circle cx="800" cy="266" r="150"/>
+    <circle cx="800" cy="266" r="112" stroke-width="3" stroke-opacity="0.45"/>
+  </g>
+  <g stroke="#f8fafc" stroke-width="5" stroke-opacity="0.8">
+    <line x1="905" y1="372" x2="1010" y2="478"/>
+  </g>
+  <!-- partitioned grid on the right: the lake, split into blocks -->
+  <g stroke="#ffffff" stroke-width="3" stroke-opacity="0.55">
+    <rect x="1180" y="70" width="360" height="390" rx="16" fill="#0f172a" fill-opacity="0.45"/>
+    <line x1="1300" y1="70" x2="1300" y2="460"/>
+    <line x1="1420" y1="70" x2="1420" y2="460"/>
+    <line x1="1180" y1="200" x2="1540" y2="200"/>
+    <line x1="1180" y1="330" x2="1540" y2="330"/>
+  </g>
+  <!-- a small results card overlapping the grid -->
+  <g>
+    <rect x="1040" y="380" width="220" height="110" rx="10" fill="#f8fafc" stroke="#0284c7" stroke-width="2"/>
+    <rect x="1056" y="396" width="188" height="14" rx="4" fill="#0284c7" opacity="0.85"/>
+    <rect x="1056" y="420" width="140" height="10" rx="4" fill="#94a3b8"/>
+    <rect x="1056" y="438" width="160" height="10" rx="4" fill="#94a3b8"/>
+    <rect x="1056" y="456" width="110" height="10" rx="4" fill="#94a3b8"/>
+  </g>
+</svg>

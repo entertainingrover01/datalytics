@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470">
+  <rect width="800" height="470" fill="#ffffff"/>
+  <style>
+    .t{font-family:sans-serif;font-size:17px;fill:#0f172a}
+    .s{font-family:sans-serif;font-size:13px;fill:#475569}
+    .b{font-family:sans-serif;font-size:17px;font-weight:bold;fill:#0f172a}
+  </style>
+  <text x="30" y="36" class="b">Streaming ingestion: shards, buffers, and the sink that makes it correct</text>
+  <!-- producer -->
+  <rect x="30" y="170" width="130" height="110" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="48" y="205" class="b">Producer</text>
+  <text x="48" y="230" class="s">trip events</text>
+  <text x="48" y="250" class="s">key = pu_zone</text>
+  <!-- KDS shards -->
+  <rect x="230" y="90" width="230" height="120" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="248" y="120" class="b">Kinesis Data Streams</text>
+  <rect x="248" y="135" width="194" height="26" rx="6" fill="#c7d2fe"/>
+  <text x="258" y="153" class="t">shard 0: t1 t2 t4 t5 t7 t7 t9</text>
+  <rect x="248" y="168" width="194" height="26" rx="6" fill="#c7d2fe"/>
+  <text x="258" y="186" class="t">shard 1: t3 t6 t3 t8</text>
+  <!-- MSK alt -->
+  <rect x="230" y="250" width="230" height="90" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="248" y="280" class="b">or MSK (Kafka)</text>
+  <text x="248" y="305" class="s">partitions + consumer groups</text>
+  <text x="248" y="325" class="s">ecosystem, broker-hour floor</text>
+  <!-- Firehose -->
+  <rect x="520" y="90" width="240" height="120" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="538" y="120" class="b">Firehose buffer</text>
+  <text x="538" y="146" class="t">flush: 3 records OR 250 s</text>
+  <text x="538" y="170" class="t">4 flushes → 8 S3 objects</text>
+  <text x="538" y="194" class="s">one buffer per date partition</text>
+  <!-- sink -->
+  <rect x="520" y="250" width="240" height="120" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="538" y="280" class="b">Sink: dedupe + watermark</text>
+  <text x="538" y="306" class="t">11 delivered → 9 trips</text>
+  <text x="538" y="330" class="t">late t9 → backfill</text>
+  <text x="538" y="354" class="s">reconciles to $137.50</text>
+  <!-- arrows -->
+  <g stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#ah)">
+    <path d="M162 200 L226 155"/><path d="M162 250 L226 285"/>
+    <path d="M462 150 L516 150"/><path d="M640 212 L640 246"/>
+  </g>
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#334155"/></marker></defs>
+  <text x="30" y="425" class="s">Ordering holds inside a shard (per key), never across shards. Delivery is at-least-once: correctness lives in the sink.</text>
+  <text x="30" y="448" class="s">Cost at 500 rec/s × 500 B: KDS provisioned $28.94 · KDS on-demand $106.56 · Firehose $192.43 (5 KB rounding) · MSK $450.64 / month</text>
+</svg>

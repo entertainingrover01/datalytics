@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<rect width="1000" height="420" fill="#ffffff"/>
+<text x="30" y="40" font-family="sans-serif" font-size="24" fill="#0f2a43">SORTKEY(pickup_date) + zone maps: skip blocks that cannot match</text>
+<g font-family="sans-serif" font-size="19">
+<rect x="30" y="90" width="290" height="110" fill="#82e0aa" stroke="#117a65"/><text x="55" y="135">Block 1: Nov 1 – Nov 1</text><text x="55" y="170">READ</text>
+<rect x="355" y="90" width="290" height="110" fill="#82e0aa" stroke="#117a65"/><text x="380" y="135">Block 2: Nov 1 – Nov 2</text><text x="380" y="170">READ</text>
+<rect x="680" y="90" width="290" height="110" fill="#eaeded" stroke="#888"/><text x="705" y="135">Block 3: Nov 2 – Nov 3</text><text x="705" y="170">SKIPPED</text>
+</g>
+<text x="30" y="270" font-family="sans-serif" font-size="19" fill="#333">Query: pickup_date = 2026-11-01. Sorted: 2 of 3 blocks read. Unsorted arrival order: 3 of 3.</text>
+<text x="30" y="310" font-family="sans-serif" font-size="19" fill="#333">At production scale this is the difference between scanning a day and scanning a year.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0f172a"/>
+  <defs>
+    <linearGradient id="lane" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <!-- producer dots -->
+  <g fill="#e2e8f0">
+    <circle cx="90" cy="150" r="10"/><circle cx="70" cy="210" r="8"/><circle cx="100" cy="270" r="11"/>
+    <circle cx="75" cy="320" r="7"/><circle cx="110" cy="190" r="6"/>
+  </g>
+  <!-- stream lanes -->
+  <rect x="170" y="120" width="330" height="56" rx="28" fill="url(#lane)" opacity="0.85"/>
+  <rect x="170" y="230" width="330" height="56" rx="28" fill="url(#lane)" opacity="0.55"/>
+  <g fill="#0f172a">
+    <rect x="205" y="140" width="34" height="16" rx="4"/><rect x="265" y="140" width="34" height="16" rx="4"/>
+    <rect x="330" y="140" width="34" height="16" rx="4"/><rect x="400" y="140" width="34" height="16" rx="4"/>
+    <rect x="230" y="250" width="34" height="16" rx="4"/><rect x="320" y="250" width="34" height="16" rx="4"/>
+    <rect x="415" y="250" width="34" height="16" rx="4"/>
+  </g>
+  <!-- buffer -->
+  <rect x="545" y="140" width="90" height="150" rx="10" fill="none" stroke="#fbbf24" stroke-width="5"/>
+  <rect x="560" y="235" width="60" height="14" fill="#fbbf24"/>
+  <rect x="560" y="215" width="60" height="14" fill="#fbbf24" opacity="0.7"/>
+  <rect x="560" y="195" width="60" height="14" fill="#fbbf24" opacity="0.45"/>
+  <!-- files -->
+  <g fill="#34d399">
+    <rect x="685" y="120" width="60" height="44" rx="6"/>
+    <rect x="685" y="190" width="60" height="44" rx="6" opacity="0.75"/>
+    <rect x="685" y="260" width="60" height="44" rx="6" opacity="0.5"/>
+  </g>
+  <g stroke="#94a3b8" stroke-width="4" fill="none">
+    <path d="M130 200 L165 155"/><path d="M130 260 L165 255"/>
+    <path d="M505 148 L540 180"/><path d="M505 258 L540 250"/>
+    <path d="M640 215 L680 210"/>
+  </g>
+</svg>

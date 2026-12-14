@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <rect width="800" height="360" fill="#0f2a43"/>
+  <circle cx="120" cy="180" r="46" fill="#2f80ed"/>
+  <circle cx="280" cy="180" r="46" fill="#27ae60"/>
+  <circle cx="440" cy="180" r="46" fill="#f2994a"/>
+  <circle cx="440" cy="80" r="30" fill="#56ccf2"/>
+  <circle cx="440" cy="280" r="30" fill="#56ccf2"/>
+  <circle cx="600" cy="180" r="46" fill="#9b51e0"/>
+  <circle cx="720" cy="180" r="34" fill="#eb5757"/>
+  <g stroke="#dbeafe" stroke-width="5" fill="none">
+    <path d="M166 180 L234 180"/>
+    <path d="M326 180 L394 180"/>
+    <path d="M486 180 L554 180"/>
+    <path d="M646 180 L686 180"/>
+    <path d="M440 134 L440 110"/>
+    <path d="M440 226 L440 250"/>
+  </g>
+  <g fill="#dbeafe">
+    <path d="M234 180 l-14 -7 v14 z"/>
+    <path d="M394 180 l-14 -7 v14 z"/>
+    <path d="M554 180 l-14 -7 v14 z"/>
+    <path d="M686 180 l-14 -7 v14 z"/>
+  </g>
+  <path d="M280 226 C 280 310, 440 310, 440 226" stroke="#f2c94c" stroke-width="4" fill="none" stroke-dasharray="8 6"/>
+  <path d="M440 226 l-6 -14 l14 4 z" fill="#f2c94c"/>
+</svg>
