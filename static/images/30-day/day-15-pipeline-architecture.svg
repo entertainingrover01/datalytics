@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="1200" height="700" fill="#ffffff"/>
+<text x="600" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Day 15 Pipeline: ADF Moves and Transforms, Synapse Serves</text>
+<text x="600" y="60" text-anchor="middle" font-size="14" fill="#64748b">Linked services point at stores, datasets describe the data, activities do the work — on an integration runtime</text>
+
+<!-- Sources -->
+<rect x="30" y="120" width="230" height="96" rx="10" fill="#ffffff" stroke="#0078d4" stroke-width="2"/>
+<rect x="30" y="120" width="230" height="34" rx="10" fill="#e0f2fe"/><rect x="30" y="144" width="230" height="10" fill="#e0f2fe"/>
+<text x="145" y="143" text-anchor="middle" font-size="15" font-weight="700" fill="#0c4a6e">ADLS Gen2 bronze</text>
+<text x="145" y="178" text-anchor="middle" font-size="13" fill="#334155">13 raw taxi rows</text>
+<text x="145" y="198" text-anchor="middle" font-size="13" fill="#334155">linked service + dataset</text>
+
+<rect x="30" y="300" width="230" height="110" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="30" y="300" width="230" height="34" rx="10" fill="#f1f5f9"/><rect x="30" y="324" width="230" height="10" fill="#f1f5f9"/>
+<text x="145" y="323" text-anchor="middle" font-size="15" font-weight="700" fill="#334155">On-prem SQL Server</text>
+<text x="145" y="356" text-anchor="middle" font-size="13" fill="#334155">reached only via a</text>
+<text x="145" y="376" text-anchor="middle" font-size="13" fill="#334155">self-hosted integration</text>
+<text x="145" y="396" text-anchor="middle" font-size="13" fill="#334155">runtime (outbound-only)</text>
+
+<!-- ADF pipeline -->
+<rect x="330" y="100" width="430" height="470" rx="12" fill="#f8fafc" stroke="#0078d4" stroke-width="2.5"/>
+<text x="545" y="132" text-anchor="middle" font-size="17" font-weight="700" fill="#0c4a6e">Azure Data Factory pipeline</text>
+<text x="545" y="154" text-anchor="middle" font-size="12.5" fill="#64748b">Azure integration runtime · $1 per 1,000 activity runs</text>
+
+<g font-size="14">
+<rect x="365" y="175" width="360" height="62" rx="9" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+<text x="545" y="201" text-anchor="middle" font-weight="700" fill="#0f172a">Lookup — watermark / control total</text>
+<text x="545" y="222" text-anchor="middle" font-size="12.5" fill="#64748b">pipeline activity · $0.005/hour</text>
+
+<rect x="365" y="262" width="360" height="62" rx="9" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+<text x="545" y="288" text-anchor="middle" font-weight="700" fill="#0f172a">Copy — bronze to staging</text>
+<text x="545" y="309" text-anchor="middle" font-size="12.5" fill="#64748b">data movement · $0.25 per DIU-hour</text>
+
+<rect x="365" y="349" width="360" height="62" rx="9" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+<text x="545" y="375" text-anchor="middle" font-weight="700" fill="#0f172a">Mapping Data Flow — cleanse, dedupe</text>
+<text x="545" y="396" text-anchor="middle" font-size="12.5" fill="#64748b">Spark cluster · $0.274/vCore-hour, 8 vCore min</text>
+
+<rect x="365" y="436" width="360" height="62" rx="9" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+<text x="545" y="462" text-anchor="middle" font-weight="700" fill="#0f172a">Stored procedure — load gold</text>
+<text x="545" y="483" text-anchor="middle" font-size="12.5" fill="#64748b">external activity · $0.00025/hour</text>
+</g>
+<g stroke="#0284c7" stroke-width="2" fill="#0284c7">
+<line x1="545" y1="237" x2="545" y2="256"/><polygon points="539,254 551,254 545,264"/>
+<line x1="545" y1="324" x2="545" y2="343"/><polygon points="539,341 551,341 545,351"/>
+<line x1="545" y1="411" x2="545" y2="430"/><polygon points="539,428 551,428 545,438"/>
+</g>
+<text x="545" y="532" text-anchor="middle" font-size="13" fill="#334155">trigger: schedule · tumbling window · event</text>
+<text x="545" y="553" text-anchor="middle" font-size="13" fill="#334155">5 activity runs per execution in the exercise</text>
+
+<!-- Synapse -->
+<rect x="830" y="100" width="340" height="470" rx="12" fill="#f8fafc" stroke="#0a4d8c" stroke-width="2.5"/>
+<text x="1000" y="132" text-anchor="middle" font-size="17" font-weight="700" fill="#0c4a6e">Synapse workspace</text>
+<text x="1000" y="154" text-anchor="middle" font-size="12.5" fill="#64748b">one workspace, two SQL engines</text>
+
+<rect x="858" y="175" width="284" height="150" rx="9" fill="#ffffff" stroke="#0a4d8c" stroke-width="1.8"/>
+<text x="1000" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Dedicated SQL pool</text>
+<text x="1000" y="226" text-anchor="middle" font-size="13" fill="#334155">MPP warehouse · 60 distributions</text>
+<text x="1000" y="247" text-anchor="middle" font-size="13" fill="#334155">HASH / ROUND_ROBIN / REPLICATE</text>
+<text x="1000" y="268" text-anchor="middle" font-size="13" fill="#334155">DW100c $876/mo always-on</text>
+<text x="1000" y="289" text-anchor="middle" font-size="13" fill="#334155">pausable · storage $23/TB-mo</text>
+<text x="1000" y="310" text-anchor="middle" font-size="12.5" fill="#64748b">gold table lives here: $137.50</text>
+
+<rect x="858" y="349" width="284" height="150" rx="9" fill="#ffffff" stroke="#0a4d8c" stroke-width="1.8"/>
+<text x="1000" y="376" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Serverless SQL pool</text>
+<text x="1000" y="400" text-anchor="middle" font-size="13" fill="#334155">T-SQL over lake files in place</text>
+<text x="1000" y="421" text-anchor="middle" font-size="13" fill="#334155">OPENROWSET · no load, no idle</text>
+<text x="1000" y="442" text-anchor="middle" font-size="13" fill="#334155">$5 per TB processed</text>
+<text x="1000" y="463" text-anchor="middle" font-size="13" fill="#334155">10 MB minimum per query</text>
+<text x="1000" y="484" text-anchor="middle" font-size="12.5" fill="#64748b">the Athena-shaped engine</text>
+
+<!-- arrows -->
+<g stroke="#0078d4" stroke-width="2.5" fill="#0078d4">
+<line x1="260" y1="168" x2="322" y2="290"/><polygon points="314,278 330,290 314,296"/>
+<line x1="260" y1="355" x2="322" y2="300" stroke-dasharray="6 4"/><polygon points="314,310 330,298 314,292"/>
+<line x1="760" y1="467" x2="850" y2="280"/><polygon points="838,288 854,274 852,294"/>
+</g>
+<text x="600" y="640" text-anchor="middle" font-size="14" fill="#334155">ADF orchestrates and moves; the data flow transforms; Synapse serves — dedicated for repeated BI, serverless for lake questions.</text>
+<text x="600" y="666" text-anchor="middle" font-size="13" fill="#64748b">Prices: Microsoft list, USD. The exercise runs this exact shape locally and reconciles $137.50.</text>
+</svg>

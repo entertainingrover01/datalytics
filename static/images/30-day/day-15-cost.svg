@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="1200" height="600" fill="#ffffff"/>
+<text x="600" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">What a Month Costs: Pipeline vs Pools</text>
+<text x="600" y="60" text-anchor="middle" font-size="14" fill="#64748b">Daily ADF pipeline (exercise) and Synapse options at Microsoft list prices, USD/month</text>
+
+<!-- bars: scale 876 -> 820px, x0=330 -->
+<g font-size="14" fill="#0f172a">
+<text x="318" y="128" text-anchor="end" font-weight="600">ADF daily pipeline</text>
+<text x="318" y="148" text-anchor="end" font-size="12" fill="#64748b">5 activities, Copy + data flow, 30 runs</text>
+<rect x="330" y="108" width="20" height="34" rx="4" fill="#38bdf8"/>
+<text x="360" y="131" font-weight="700">$21.59</text>
+
+<text x="318" y="218" text-anchor="end" font-weight="600">Serverless SQL pool</text>
+<text x="318" y="238" text-anchor="end" font-size="12" fill="#64748b">10 TB processed in the month</text>
+<rect x="330" y="198" width="47" height="34" rx="4" fill="#7dd3fc"/>
+<text x="387" y="221" font-weight="700">$50.00</text>
+
+<text x="318" y="308" text-anchor="end" font-weight="600">Dedicated DW100c, paused</text>
+<text x="318" y="328" text-anchor="end" font-size="12" fill="#64748b">8h × 22 days + 1 TB storage</text>
+<rect x="330" y="288" width="219" height="34" rx="4" fill="#0284c7"/>
+<text x="559" y="311" font-weight="700">$234.20</text>
+
+<text x="318" y="398" text-anchor="end" font-weight="600">Dedicated DW100c, always-on</text>
+<text x="318" y="418" text-anchor="end" font-size="12" fill="#64748b">730 hours, before storage</text>
+<rect x="330" y="378" width="820" height="34" rx="4" fill="#0a4d8c"/>
+<text x="1136" y="401" text-anchor="end" font-weight="700" fill="#ffffff">$876</text>
+</g>
+
+<line x1="330" y1="90" x2="330" y2="440" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="330" y1="440" x2="1160" y2="440" stroke="#cbd5e1" stroke-width="1.5"/>
+
+<rect x="90" y="468" width="1020" height="86" rx="10" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.5"/>
+<text x="600" y="498" text-anchor="middle" font-size="15" fill="#0c4a6e">Break-even: serverless at $5/TB beats always-on DW100c below 175.2 TB processed/month (~5.8 TB/day),</text>
+<text x="600" y="524" text-anchor="middle" font-size="15" fill="#0c4a6e">and beats the paused pool below 46.8 TB/month. Above that, dedicated wins if queries repeat on loaded tables.</text>
+</svg>
