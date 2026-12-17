@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <rect width="800" height="360" fill="#0f2a43"/>
+  <!-- stacked immutable files -->
+  <g>
+    <rect x="150" y="238" width="330" height="42" rx="8" fill="#2f80ed"/>
+    <rect x="150" y="186" width="330" height="42" rx="8" fill="#27ae60"/>
+    <rect x="150" y="134" width="330" height="42" rx="8" fill="#56ccf2" opacity="0.55"/>
+    <rect x="150" y="134" width="330" height="42" rx="8" fill="none" stroke="#eb5757" stroke-width="3" stroke-dasharray="10 7"/>
+    <rect x="150" y="82" width="330" height="42" rx="8" fill="#f2994a"/>
+  </g>
+  <!-- transaction log spine: one node per version -->
+  <g stroke="#dbeafe" stroke-width="5">
+    <path d="M580 280 L580 103"/>
+  </g>
+  <circle cx="580" cy="280" r="17" fill="#2f80ed" stroke="#dbeafe" stroke-width="4"/>
+  <circle cx="580" cy="207" r="17" fill="#27ae60" stroke="#dbeafe" stroke-width="4"/>
+  <circle cx="580" cy="103" r="17" fill="#f2994a" stroke="#dbeafe" stroke-width="4"/>
+  <g stroke="#dbeafe" stroke-width="4" stroke-dasharray="2 8">
+    <path d="M480 259 L563 272"/>
+    <path d="M480 207 L563 207"/>
+    <path d="M480 103 L563 103"/>
+  </g>
+  <!-- delta triangle -->
+  <path d="M692 84 L756 196 L628 196 Z" fill="none" stroke="#f2c94c" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="692" cy="158" r="11" fill="#f2c94c"/>
+  <!-- time-travel arc back to an earlier version -->
+  <path d="M580 86 C 470 18, 300 22, 228 68" stroke="#9b51e0" stroke-width="4" fill="none" stroke-dasharray="8 6"/>
+  <path d="M228 68 l16 -3 l-6 14 z" fill="#9b51e0"/>
+</svg>

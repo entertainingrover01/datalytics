@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#123">
+    <text x="400" y="32" text-anchor="middle" font-size="16" font-weight="bold">Delta Lake: immutable files + a versioned transaction log</text>
+
+    <rect x="30" y="60" width="230" height="250" rx="10" fill="#eaf2fd" stroke="#2f80ed" stroke-width="2"/>
+    <text x="145" y="88" text-anchor="middle" font-weight="bold">Version 0 — initial load</text>
+    <text x="50" y="122">+ part-2026-11-01-a (4 rows)</text>
+    <text x="50" y="150">+ part-2026-11-02-a (3 rows)</text>
+    <text x="50" y="178">+ part-2026-11-03-a (2 rows)</text>
+    <text x="50" y="222">9 rows · $147.50</text>
+    <text x="50" y="248" fill="#eb5757">trip 9 fare wrong: $19.50</text>
+
+    <path d="M268 185 L302 185" stroke="#123" stroke-width="3"/>
+    <path d="M302 185 l-12 -6 v12 z" fill="#123"/>
+
+    <rect x="310" y="60" width="230" height="250" rx="10" fill="#e8f7ee" stroke="#27ae60" stroke-width="2"/>
+    <text x="425" y="88" text-anchor="middle" font-weight="bold">Version 1 — MERGE</text>
+    <text x="330" y="122">1 updated · 0 inserted</text>
+    <text x="330" y="150">3 duplicates ignored</text>
+    <text x="330" y="186" fill="#eb5757">− part-2026-11-03-a</text>
+    <text x="330" y="214">+ part-2026-11-03-b (2 rows)</text>
+    <text x="330" y="252">9 rows · $137.50</text>
+    <text x="330" y="278">other files untouched</text>
+
+    <path d="M548 185 L582 185" stroke="#123" stroke-width="3"/>
+    <path d="M582 185 l-12 -6 v12 z" fill="#123"/>
+
+    <rect x="590" y="60" width="190" height="250" rx="10" fill="#fdf3e7" stroke="#f2994a" stroke-width="2"/>
+    <text x="685" y="88" text-anchor="middle" font-weight="bold">Version 2 — schema</text>
+    <text x="610" y="122">+ column tip_usd</text>
+    <text x="610" y="150">metadata only</text>
+    <text x="610" y="178">no files rewritten</text>
+    <text x="610" y="222">old rows: tip = NULL</text>
+    <text x="610" y="252">9 rows · $137.50</text>
+
+    <path d="M425 322 C 425 362, 145 362, 145 320" stroke="#9b51e0" stroke-width="3" fill="none" stroke-dasharray="8 6"/>
+    <path d="M145 318 l-5 14 l14 -4 z" fill="#9b51e0"/>
+    <text x="285" y="386" text-anchor="middle" fill="#9b51e0">time travel: VERSION AS OF 0 replays the log to $147.50</text>
+  </g>
+</svg>
