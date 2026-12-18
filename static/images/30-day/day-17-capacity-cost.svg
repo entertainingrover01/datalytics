@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="1200" height="620" fill="#f8fafc"/>
+  <text x="600" y="48" text-anchor="middle" font-size="30" font-weight="bold" fill="#0f2a4a">Fabric capacity: pay-as-you-go, $0.18 per CU-hour (East US)</text>
+  <!-- bars: scale 8409.60 -> 760px, x0=330 -->
+  <g font-size="20" fill="#0f2a4a">
+    <text x="315" y="140" text-anchor="end">F2 always on</text>
+    <rect x="330" y="112" width="24" height="40" rx="5" fill="#38bdf8"/>
+    <text x="366" y="140" font-weight="bold">$262.80/mo</text>
+
+    <text x="315" y="230" text-anchor="end">F8 scheduled*</text>
+    <rect x="330" y="202" width="29" height="40" rx="5" fill="#34d399"/>
+    <text x="371" y="230" font-weight="bold">$316.80/mo</text>
+
+    <text x="315" y="320" text-anchor="end">F8 always on</text>
+    <rect x="330" y="292" width="95" height="40" rx="5" fill="#2563eb"/>
+    <text x="437" y="320" font-weight="bold">$1,051.20/mo</text>
+
+    <text x="315" y="410" text-anchor="end">F64 always on</text>
+    <rect x="330" y="382" width="760" height="40" rx="5" fill="#1e3a8a"/>
+    <text x="330" y="458" font-weight="bold">$8,409.60/mo</text>
+    <text x="330" y="486" font-size="17" fill="#475569">the tier where free-license viewers can read Power BI reports</text>
+  </g>
+  <line x1="330" y1="92" x2="330" y2="442" stroke="#94a3b8" stroke-width="2"/>
+  <g font-size="18" fill="#475569">
+    <text x="60" y="520">* F8 running 10 hours × 22 weekdays, paused nights and weekends: pausing stops the capacity meter.</text>
+    <text x="60" y="552">OneLake hot storage is separate: 1 TB = $26.62/month, billed even while capacity is paused.</text>
+    <text x="60" y="584">Bars are to scale. The F64 jump is a licensing threshold, not a compute need for most teams.</text>
+  </g>
+</svg>
