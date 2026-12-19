@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="504" viewBox="0 0 1200 504">
+  <rect width="1200" height="504" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" fill="#123">
+    <text x="600" y="40" text-anchor="middle" font-size="22" font-weight="bold">Bytes scanned: column pruning x partition pruning</text>
+    <text x="600" y="68" text-anchor="middle" font-size="15">Query: SELECT sum(fare_usd) WHERE pickup_date = Nov 1  (9 trips, 3 columns x 8 logical bytes)</text>
+
+    <text x="60" y="118" font-size="16">SELECT *, no partition filter</text>
+    <rect x="470" y="96" width="648" height="30" fill="#eb5757"/>
+    <text x="1128" y="118" font-size="16" font-weight="bold">216 B</text>
+
+    <text x="60" y="168" font-size="16">Needed columns only</text>
+    <rect x="470" y="146" width="432" height="30" fill="#f2994a"/>
+    <text x="912" y="168" font-size="16" font-weight="bold">144 B</text>
+
+    <text x="60" y="218" font-size="16">SELECT *, partitioned by date</text>
+    <rect x="470" y="196" width="288" height="30" fill="#2f80ed"/>
+    <text x="768" y="218" font-size="16" font-weight="bold">96 B</text>
+
+    <text x="60" y="268" font-size="16">Needed columns + partition prune</text>
+    <rect x="470" y="246" width="192" height="30" fill="#27ae60"/>
+    <text x="672" y="268" font-size="16" font-weight="bold">64 B  (-70.4%)</text>
+
+    <line x1="60" y1="306" x2="1140" y2="306" stroke="#c9d9ec" stroke-width="2"/>
+    <text x="60" y="342" font-size="17" font-weight="bold">Same shape at scale (365 daily partitions, 4 GiB/day all columns):</text>
+    <text x="60" y="384" font-size="16">SELECT *, no partition:  1,460 GiB  =  $8.91/query  =  $267.33/month daily</text>
+    <text x="60" y="420" font-size="16">Needed columns, no partition:  365 GiB  =  $2.23/query  =  $66.83/month daily</text>
+    <text x="60" y="456" font-size="16" fill="#1e7a46" font-weight="bold">Needed columns + partition prune:  1 GiB  =  $0.0061/query  =  $0.18/month daily</text>
+    <text x="600" y="492" text-anchor="middle" font-size="13">On-demand at $6.25/TiB. At toy scale the 10 MB minimum floor hides all of this.</text>
+  </g>
+</svg>
